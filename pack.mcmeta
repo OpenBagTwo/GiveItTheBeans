@@ -9,7 +9,7 @@
 	"overlays": {
 		"entries": [
 		    {
-                "directory": "26_3",
+                "directory": "overlay_26_3",
                 "min_format": 108,
                 "max_format": 9999999
             }
